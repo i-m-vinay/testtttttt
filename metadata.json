@@ -1,0 +1,6 @@
+{
+  "name": "I-Pro Solutions",
+  "description": "Rebuilt I-Pro Solutions platform for IP Consulting, Trademark, Copyright, Patent and business growth services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

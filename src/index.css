@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-navy: #101E3E;
+  --color-secondary-navy: #1e293b;
+  --color-orange-cta: #FF6B00;
+  --color-orange-cta-hover: #E05E00;
+  --color-accellx-teal: #14B8A6;
+  --color-accellx-teal-hover: #0D9488;
+  --color-success-green: #22c55e;
+  --color-neutral-slate: #475569;
+  --color-border-slate: #e2e8f0;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #1e293b;
+  }
+}
+
+/* Custom micro-interactions and scroll animation utilities */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Prevent double boundaries zoom and iOS zoom */
+input, select, textarea {
+  font-size: 16px !important;
+}
+
+/* Custom transitions */
+.transition-smooth {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
